@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456" width="400" height="456" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>One dot is one month: Granularity, Landfield, Wuzzals, AI Financial, SparkEyes, Freelance, Seneca.</title>
+<style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .8s ease-out both}
+.now{animation:now 2.4s ease-in-out infinite}
+@keyframes rise{from{opacity:.4;transform:translateY(10px)}}
+@keyframes fade{from{opacity:.4}}
+@keyframes now{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.rise,.fade,.now{animation:none}}
+</style>
+<rect width="400" height="456" rx="24" fill="#f5f5f7"/>
+<text x="22.0" y="50.0" font-size="21" font-weight="700" fill="#1d1d1f" text-anchor="start">Work and school, month by month</text>
+<text x="22.0" y="84.0" font-size="13" font-weight="400" fill="#66666b" text-anchor="start">2024</text>
+<text x="122.4" y="84.0" font-size="13" font-weight="400" fill="#66666b" text-anchor="start">2025</text>
+<text x="231.9" y="84.0" font-size="13" font-weight="400" fill="#66666b" text-anchor="start">2026</text>
+<text x="341.5" y="84.0" font-size="13" font-weight="400" fill="#66666b" text-anchor="start">2027</text>
+<path d="M26.6 134.0h.01M35.7 134.0h.01M44.8 134.0h.01M53.9 134.0h.01M63.1 134.0h.01M72.2 134.0h.01M81.3 134.0h.01M90.5 134.0h.01M99.6 134.0h.01M108.7 134.0h.01M117.8 134.0h.01M127.0 134.0h.01M136.1 134.0h.01M145.2 134.0h.01M154.4 134.0h.01M163.5 134.0h.01M172.6 134.0h.01M181.7 134.0h.01M190.9 134.0h.01M200.0 134.0h.01M209.1 134.0h.01M218.3 134.0h.01M227.4 134.0h.01M236.5 134.0h.01M245.6 134.0h.01M254.8 134.0h.01M263.9 134.0h.01M273.0 134.0h.01M346.1 134.0h.01M355.2 134.0h.01M364.3 134.0h.01M373.4 134.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.15s" fill="#0071e3"><circle cx="282.2" cy="134" r="3.3"/><circle cx="291.3" cy="134" r="3.3"/><circle cx="300.4" cy="134" r="3.3"/><circle cx="309.5" cy="134" r="3.3"/><circle cx="318.7" cy="134" r="3.3"/><circle cx="327.8" cy="134" r="3.3"/></g>
+<path d="M336.9 134.0h.01" stroke="#0071e3" stroke-width="6.6" stroke-linecap="round" fill="none" class="now"/>
+<text x="22.0" y="120.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">Granularity</text>
+<text x="378.0" y="120.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">7 months</text>
+<path d="M26.6 180.0h.01M35.7 180.0h.01M44.8 180.0h.01M53.9 180.0h.01M63.1 180.0h.01M72.2 180.0h.01M81.3 180.0h.01M90.5 180.0h.01M99.6 180.0h.01M108.7 180.0h.01M117.8 180.0h.01M127.0 180.0h.01M136.1 180.0h.01M145.2 180.0h.01M154.4 180.0h.01M163.5 180.0h.01M172.6 180.0h.01M181.7 180.0h.01M190.9 180.0h.01M200.0 180.0h.01M209.1 180.0h.01M218.3 180.0h.01M227.4 180.0h.01M236.5 180.0h.01M245.6 180.0h.01M254.8 180.0h.01M346.1 180.0h.01M355.2 180.0h.01M364.3 180.0h.01M373.4 180.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.23s" fill="#0071e3"><circle cx="263.9" cy="180" r="3.3"/><circle cx="273.0" cy="180" r="3.3"/><circle cx="282.2" cy="180" r="3.3"/><circle cx="291.3" cy="180" r="3.3"/><circle cx="300.4" cy="180" r="3.3"/><circle cx="309.5" cy="180" r="3.3"/><circle cx="318.7" cy="180" r="3.3"/><circle cx="327.8" cy="180" r="3.3"/></g>
+<path d="M336.9 180.0h.01" stroke="#0071e3" stroke-width="6.6" stroke-linecap="round" fill="none" class="now"/>
+<text x="22.0" y="166.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">Landfield</text>
+<text x="378.0" y="166.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">9 months</text>
+<path d="M26.6 226.0h.01M35.7 226.0h.01M44.8 226.0h.01M53.9 226.0h.01M63.1 226.0h.01M72.2 226.0h.01M81.3 226.0h.01M90.5 226.0h.01M99.6 226.0h.01M108.7 226.0h.01M117.8 226.0h.01M127.0 226.0h.01M136.1 226.0h.01M145.2 226.0h.01M154.4 226.0h.01M163.5 226.0h.01M172.6 226.0h.01M181.7 226.0h.01M190.9 226.0h.01M200.0 226.0h.01M209.1 226.0h.01M218.3 226.0h.01M227.4 226.0h.01M236.5 226.0h.01M245.6 226.0h.01M254.8 226.0h.01M263.9 226.0h.01M327.8 226.0h.01M336.9 226.0h.01M346.1 226.0h.01M355.2 226.0h.01M364.3 226.0h.01M373.4 226.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.31s" fill="#1d1d1f"><circle cx="273.0" cy="226" r="3.3"/><circle cx="282.2" cy="226" r="3.3"/><circle cx="291.3" cy="226" r="3.3"/><circle cx="300.4" cy="226" r="3.3"/><circle cx="309.5" cy="226" r="3.3"/><circle cx="318.7" cy="226" r="3.3"/></g>
+<text x="22.0" y="212.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">Wuzzals</text>
+<text x="378.0" y="212.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">6 months</text>
+<path d="M26.6 272.0h.01M35.7 272.0h.01M44.8 272.0h.01M53.9 272.0h.01M63.1 272.0h.01M72.2 272.0h.01M81.3 272.0h.01M90.5 272.0h.01M99.6 272.0h.01M108.7 272.0h.01M117.8 272.0h.01M127.0 272.0h.01M136.1 272.0h.01M145.2 272.0h.01M154.4 272.0h.01M163.5 272.0h.01M172.6 272.0h.01M181.7 272.0h.01M190.9 272.0h.01M236.5 272.0h.01M245.6 272.0h.01M254.8 272.0h.01M263.9 272.0h.01M273.0 272.0h.01M282.2 272.0h.01M291.3 272.0h.01M300.4 272.0h.01M309.5 272.0h.01M318.7 272.0h.01M327.8 272.0h.01M336.9 272.0h.01M346.1 272.0h.01M355.2 272.0h.01M364.3 272.0h.01M373.4 272.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.39s" fill="#1d1d1f"><circle cx="200.0" cy="272" r="3.3"/><circle cx="209.1" cy="272" r="3.3"/><circle cx="218.3" cy="272" r="3.3"/><circle cx="227.4" cy="272" r="3.3"/></g>
+<text x="22.0" y="258.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">AI Financial</text>
+<text x="378.0" y="258.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">4 months</text>
+<path d="M26.6 318.0h.01M35.7 318.0h.01M44.8 318.0h.01M53.9 318.0h.01M63.1 318.0h.01M72.2 318.0h.01M81.3 318.0h.01M90.5 318.0h.01M99.6 318.0h.01M108.7 318.0h.01M117.8 318.0h.01M218.3 318.0h.01M227.4 318.0h.01M236.5 318.0h.01M245.6 318.0h.01M254.8 318.0h.01M263.9 318.0h.01M273.0 318.0h.01M282.2 318.0h.01M291.3 318.0h.01M300.4 318.0h.01M309.5 318.0h.01M318.7 318.0h.01M327.8 318.0h.01M336.9 318.0h.01M346.1 318.0h.01M355.2 318.0h.01M364.3 318.0h.01M373.4 318.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.47s" fill="#1d1d1f"><circle cx="127.0" cy="318" r="3.3"/><circle cx="136.1" cy="318" r="3.3"/><circle cx="145.2" cy="318" r="3.3"/><circle cx="154.4" cy="318" r="3.3"/><circle cx="163.5" cy="318" r="3.3"/><circle cx="172.6" cy="318" r="3.3"/><circle cx="181.7" cy="318" r="3.3"/><circle cx="190.9" cy="318" r="3.3"/><circle cx="200.0" cy="318" r="3.3"/><circle cx="209.1" cy="318" r="3.3"/></g>
+<text x="22.0" y="304.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">SparkEyes</text>
+<text x="378.0" y="304.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">10 months</text>
+<path d="M127.0 364.0h.01M136.1 364.0h.01M145.2 364.0h.01M154.4 364.0h.01M163.5 364.0h.01M172.6 364.0h.01M181.7 364.0h.01M190.9 364.0h.01M200.0 364.0h.01M209.1 364.0h.01M218.3 364.0h.01M227.4 364.0h.01M236.5 364.0h.01M245.6 364.0h.01M254.8 364.0h.01M263.9 364.0h.01M273.0 364.0h.01M282.2 364.0h.01M291.3 364.0h.01M300.4 364.0h.01M309.5 364.0h.01M318.7 364.0h.01M327.8 364.0h.01M336.9 364.0h.01M346.1 364.0h.01M355.2 364.0h.01M364.3 364.0h.01M373.4 364.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.55s" fill="#1d1d1f"><circle cx="26.6" cy="364" r="3.3"/><circle cx="35.7" cy="364" r="3.3"/><circle cx="44.8" cy="364" r="3.3"/><circle cx="53.9" cy="364" r="3.3"/><circle cx="63.1" cy="364" r="3.3"/><circle cx="72.2" cy="364" r="3.3"/><circle cx="81.3" cy="364" r="3.3"/><circle cx="90.5" cy="364" r="3.3"/><circle cx="99.6" cy="364" r="3.3"/><circle cx="108.7" cy="364" r="3.3"/><circle cx="117.8" cy="364" r="3.3"/></g>
+<text x="22.0" y="350.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">Freelance</text>
+<text x="378.0" y="350.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">11 months</text>
+<path d="M26.6 410.0h.01M35.7 410.0h.01M44.8 410.0h.01M53.9 410.0h.01M63.1 410.0h.01M72.2 410.0h.01M81.3 410.0h.01M90.5 410.0h.01M99.6 410.0h.01M108.7 410.0h.01" stroke="#d2d2d7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g class="fade" style="animation-delay:0.63s" fill="#0071e3"><circle cx="117.8" cy="410" r="3.3"/><circle cx="127.0" cy="410" r="3.3"/><circle cx="136.1" cy="410" r="3.3"/><circle cx="145.2" cy="410" r="3.3"/><circle cx="154.4" cy="410" r="3.3"/><circle cx="163.5" cy="410" r="3.3"/><circle cx="172.6" cy="410" r="3.3"/><circle cx="181.7" cy="410" r="3.3"/><circle cx="190.9" cy="410" r="3.3"/><circle cx="200.0" cy="410" r="3.3"/><circle cx="209.1" cy="410" r="3.3"/><circle cx="218.3" cy="410" r="3.3"/><circle cx="227.4" cy="410" r="3.3"/><circle cx="236.5" cy="410" r="3.3"/><circle cx="245.6" cy="410" r="3.3"/><circle cx="254.8" cy="410" r="3.3"/><circle cx="263.9" cy="410" r="3.3"/><circle cx="273.0" cy="410" r="3.3"/><circle cx="282.2" cy="410" r="3.3"/><circle cx="291.3" cy="410" r="3.3"/><circle cx="300.4" cy="410" r="3.3"/><circle cx="309.5" cy="410" r="3.3"/><circle cx="318.7" cy="410" r="3.3"/><circle cx="327.8" cy="410" r="3.3"/></g>
+<path d="M336.9 410.0h.01" stroke="#0071e3" stroke-width="6.6" stroke-linecap="round" fill="none" class="now"/>
+<circle cx="346.1" cy="410" r="2.5" fill="none" stroke="#0071e3" stroke-width="1.6"/>
+<circle cx="355.2" cy="410" r="2.5" fill="none" stroke="#0071e3" stroke-width="1.6"/>
+<circle cx="364.3" cy="410" r="2.5" fill="none" stroke="#0071e3" stroke-width="1.6"/>
+<circle cx="373.4" cy="410" r="2.5" fill="none" stroke="#0071e3" stroke-width="1.6"/>
+<text x="22.0" y="396.0" font-size="15" font-weight="600" fill="#1d1d1f" text-anchor="start">Seneca</text>
+<text x="378.0" y="396.0" font-size="14" font-weight="400" fill="#66666b" text-anchor="end">25 of 29 months</text>
+</svg>
